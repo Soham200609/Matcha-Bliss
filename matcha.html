@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matcha Bliss</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<script>
+  function toggleInfo(button) {
+    const paragraph = button.nextElementSibling;
+    paragraph.classList.toggle("hidden");
+  }
+</script>
+
+<body class="bg-[#264e36] text-[#f2f2e1] font-sans">
+
+<!-- Header -->
+<header class="bg-[#36813a] p-4 flex flex-col items-center shadow-md">
+  <!-- Logo -->
+  <h1 class="text-2xl font-bold text-white mb-2">Matcha Bliss</h1>
+
+  <!-- Centered Navigation Menu -->
+  <nav class="relative z-50">
+    <ul class="flex gap-10 font-medium text-white">
+      <li><a href="#home" class="hover:underline">Home</a></li>
+
+      <!-- Products Dropdown -->
+      <li class="relative group">
+        <a href="#products" class="hover:underline">Products</a>
+        <ul class="absolute left-1/2 -translate-x-1/2 top-full mt-2 bg-[#36813a] text-white rounded shadow-md min-w-[220px] hidden group-hover:flex flex-col z-50">
+          <li><a href="#latte" class="px-4 py-2 hover:bg-[#2e6f2e]">Matcha Latte</a></li>
+          <li><a href="#powder" class="px-4 py-2 hover:bg-[#2e6f2e]">Matcha Powder </a></li>
+          <li><a href="#ashwagandha" class="px-4 py-2 hover:bg-[#2e6f2e]">Matcha Ashwagandha </a></li>
+          <li><a href="#elaichi" class="px-4 py-2 hover:bg-[#2e6f2e]">Matcha Elaichi</a></li>
+          <li><a href="#shots" class="px-4 py-2 hover:bg-[#2e6f2e]">Matcha shots</a></li>
+          <li><a href="#icedtea" class="px-4 py-2 hover:bg-[#2e6f2e]">Matcha Lemon Iced Tea</a></li>
+          <li><a href="#protein" class="px-4 py-2 hover:bg-[#2e6f2e]">Matcha Protein Shake</a></li>
+        </ul>
+      </li>
+
+      
+
+      <!-- About Dropdown -->
+      <li class="relative group">
+        <a href="#about" class="hover:underline">About</a>
+        <ul class="absolute left-1/2 -translate-x-1/2 top-full mt-2 bg-[#36813a] text-white rounded shadow-md min-w-[240px] hidden group-hover:flex flex-col z-50">
+          <li><a href="#manifesto" class="px-4 py-2 hover:bg-[#2e6f2e]">🍵 The Matcha Manifesto</a></li>
+          <li><a href="#journey" class="px-4 py-2 hover:bg-[#2e6f2e]">🧭 Our Journey to Bliss</a></li>
+          <li><a href="#green" class="px-4 py-2 hover:bg-[#2e6f2e]">🍃 Green Inside Out</a></li>
+          <li><a href="#kyoto" class="px-4 py-2 hover:bg-[#2e6f2e]">🎎 Kyoto to Your Cup</a></li>
+          <li><a href="#whatsinyourcup" class="px-4 py-2 hover:bg-[#2e6f2e]">🔬 What’s in Your Cup?</a></li>
+          <li><a href="#soul" class="px-4 py-2 hover:bg-[#2e6f2e]">💚 Soul Behind the Sip</a></li>
+          <li><a href="#ritual" class="px-4 py-2 hover:bg-[#2e6f2e]">🌿 The Matcha Ritual</a></li>
+        </ul>
+      </li> 
+
+      <!-- Contact Dropdown -->
+      <li class="relative group">
+  <a href="#contact" class="hover:underline">Contact</a>
+  <ul class="absolute left-1/2 -translate-x-1/2 top-full mt- bg-[#36813a] text-white rounded shadow-md min-w-[240px] hidden group-hover:flex flex-col z-50">
+    <li><a href="#email" class="px-4 py-2 hover:bg-[#2e6f2e] block">Email Us</a></li>
+    <li><a href="#whatsapp" class="px-4 py-2 hover:bg-[#2e6f2e] block">WhatsApp</a></li>
+    <li><a href="#support" class="px-4 py-2 hover:bg-[#2e6f2e] block">Customer Support</a></li>
+    <li><a href="#storelocator" class="px-4 py-2 hover:bg-[#2e6f2e] block">Store Locator</a></li>
+  </ul>
+</li>
+
+
+</header>
+
+
+</header>
+
+
+
+
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="text-center py-16 px-4">
+    <h2 class="text-4xl font-extrabold mb-4 text-[#d7eacc]">For Every Matcha Lover</h2>
+    <p class="mb-6 text-lg text-[#bce5bc]">Experience authentic Japanese Matcha in every sip.</p>
+    <button class="bg-[#6eaa6e] text-white px-6 py-3 rounded-full hover:bg-[#5b965b]">Shop Now</button>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="bg-[#3d704a] py-12">
+  <h3 class="text-center text-3xl font-bold mb-4 text-[#f2f2e1]">Our Products</h3>
+  <p class="text-center text-sm text-[#cce7cc] mb-6">← Scroll to explore →</p>
+
+  <!-- Scrollable Container -->
+  <div class="flex overflow-x-auto space-x-6 px-8 scroll-smooth snap-x snap-mandatory">
+
+    <!-- Product 1 -->
+    <div class="product-card bg-white rounded-xl p-4 shadow-lg text-center text-[#264e36] min-w-[300px] max-w-[300px] snap-start shrink-0 transition-all duration-500 ease-in-out transform hover:scale-105 hover:shadow-2xl hover:cursor-pointer">
+      <img src="C:\SYBSCIT\VS_CODE\matcha.jpg.png" alt="Matcha Latte" class="mx-auto h-48 object-cover rounded-xl mb-3">
+      <h4 class="text-lg font-semibold">Matcha Latte</h4>
+      <p class="text-[#6eaa6e] mb-3 text-sm">Ready-to-drink creamy latte blend.</p>
+      <button onclick="toggleInfo(this)" class="bg-[#36813a] text-white px-3 py-1.5 rounded-full text-sm">Learn More</button>
+      <p class="extra-info max-h-0 overflow-hidden opacity-0 pt-0 transition-all duration-700 ease-in-out text-sm text-[#264e36] text-left mt-2">
+        Our Matcha Latte is made using ceremonial-grade matcha blended with creamy oat milk. It’s lightly sweetened and ready in under 2 minutes — just mix and sip!
+      </p>
+    </div>
+
+    <!-- Product 2 -->
+     <div class="product-card bg-white rounded-xl p-4 shadow-lg text-center text-[#264e36] min-w-[300px] max-w-[300px] snap-start shrink-0 transition-all duration-500 ease-in-out transform hover:scale-105 hover:shadow-2xl hover:cursor-pointer">
+      <img src="C:\SYBSCIT\VS_CODE\powder.jpg.png" alt="Matcha Powder" class="mx-auto h-48 object-cover rounded-xl mb-3">
+      <h4 class="text-lg font-semibold">Pure Matcha Powder</h4>
+      <p class="text-[#6eaa6e] mb-3 text-sm">Stone-ground ceremonial grade matcha.</p>
+      <button onclick="toggleInfo(this)" class="bg-[#36813a] text-white px-3 py-1.5 rounded-full text-sm">Learn More</button>
+      <p class="extra-info max-h-0 overflow-hidden opacity-0 pt-0 transition-all duration-700 ease-in-out text-sm text-[#264e36] text-left mt-2">
+        Our Pure Matcha Powder is sourced from the lush green fields of Uji, Kyoto – the birthplace of premium Japanese matcha. Hand-picked and stone-ground to preserve flavor and nutrients, it's perfect for traditional tea ceremonies or modern wellness rituals.
+      </p>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card bg-white rounded-xl p-4 shadow-lg text-center text-[#264e36] min-w-[300px] max-w-[300px] snap-start shrink-0 transition-all duration-500 ease-in-out transform hover:scale-105 hover:shadow-2xl hover:cursor-pointer">
+      <img src= "C:\SYBSCIT\VS_CODE\ashw.jpg.png"alt="Starter Kit" class="mx-auto h-48 object-cover rounded-xl mb-3">
+      <h4 class="text-lg font-semibold">Matcha with Ashwagandha</h4>
+      <p class="text-[#6eaa6e] mb-3 text-sm">Rooted in Ayurveda, infused with pure ancient Ashwagandha.</p>
+      <button onclick="toggleInfo(this)" class="bg-[#36813a] text-white px-3 py-1.5 rounded-full text-sm">Learn More</button>
+      <p class="extra-info max-h-0 overflow-hidden opacity-0 pt-0 transition-all duration-700 ease-in-out text-sm text-[#264e36] text-left mt-2">
+        A powerful green kick in a tiny sip — our Matcha Shots deliver instant energy, focus, and detox in under 30 seconds. No jitters, no crash — just clean, calm fuel for your day.
+      </p>
+    </div>
+
+       <!-- Product 4 -->
+    <div class="product-card bg-white rounded-xl p-4 shadow-lg text-center text-[#264e36] min-w-[300px] max-w-[300px] snap-start shrink-0 transition-all duration-500 ease-in-out transform hover:scale-105 hover:shadow-2xl hover:cursor-pointer">
+      <img src="C:\SYBSCIT\VS_CODE\elaichi.jpg.png"alt="Starter Kit" class="mx-auto h-48 object-cover rounded-xl mb-3">
+      <h4 class="text-lg font-semibold">Matcha Elaichi</h4>
+      <p class="text-[#6eaa6e] mb-3 text-sm">Elegance in every sip — matcha elevated with aromatic elaichi.</p>
+      <button onclick="toggleInfo(this)" class="bg-[#36813a] text-white px-3 py-1.5 rounded-full text-sm">Learn More</button>
+      <p class="extra-info max-h-0 overflow-hidden opacity-0 pt-0 transition-all duration-700 ease-in-out text-sm text-[#264e36] text-left mt-2">
+        Matcha Elaichi blends the earthy richness of matcha with the warm, aromatic touch of Indian cardamom. It’s your mindful, modern chai — energizing without the crash.
+      </p>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product-card bg-white rounded-xl p-4 shadow-lg text-center text-[#264e36] min-w-[300px] max-w-[300px] snap-start shrink-0 transition-all duration-500 ease-in-out transform hover:scale-105 hover:shadow-2xl hover:cursor-pointer">
+      <img src="C:\SYBSCIT\VS_CODE\shots.jpg.png" alt="Starter Kit" class="mx-auto h-48 object-cover rounded-xl mb-3">
+      <h4 class="text-lg font-semibold">Matcha Shots</h4>
+      <p class="text-[#6eaa6e] mb-3 text-sm">Quick, clean, and powerful — your daily shot of matcha wellness.</p>
+      <button onclick="toggleInfo(this)" class="bg-[#36813a] text-white px-3 py-1.5 rounded-full text-sm">Learn More</button>
+      <p class="extra-info max-h-0 overflow-hidden opacity-0 pt-0 transition-all duration-700 ease-in-out text-sm text-[#264e36] text-left mt-2">
+        A powerful green kick in a tiny sip — our Matcha Shots deliver instant energy, focus, and detox in under 30 seconds. No jitters, no crash — just clean, calm fuel for your day.
+      </p>
+    </div>
+
+
+    <!-- Product 6 -->
+    <div class="product-card bg-white rounded-xl p-4 shadow-lg text-center text-[#264e36] min-w-[300px] max-w-[300px] snap-start shrink-0 transition-all duration-500 ease-in-out transform hover:scale-105 hover:shadow-2xl hover:cursor-pointer">
+      <img src= alt="Starter Kit" class="mx-auto h-48 object-cover rounded-xl mb-3">
+      <h4 class="text-lg font-semibold">Matcha Lemon Iced Tea</h4>
+      <p class="text-[#6eaa6e] mb-3 text-sm">Lemon, leaf, and clarity — chilled matcha, the luxe way.</p>
+      <button onclick="toggleInfo(this)" class="bg-[#36813a] text-white px-3 py-1.5 rounded-full text-sm">Learn More</button>
+      <p class="extra-info max-h-0 overflow-hidden opacity-0 pt-0 transition-all duration-700 ease-in-out text-sm text-[#264e36] text-left mt-2">
+        Cool meets clean — a zesty blend of lemon and matcha for the ultimate refreshing detox.
+      </p>
+    </div>
+    
+    <!-- Product 7 -->
+    <div class="product-card bg-white rounded-xl p-4 shadow-lg text-center text-[#264e36] min-w-[300px] max-w-[300px] snap-start shrink-0 transition-all duration-500 ease-in-out transform hover:scale-105 hover:shadow-2xl hover:cursor-pointer">
+      <img src= alt="Starter Kit" class="mx-auto h-48 object-cover rounded-xl mb-3">
+      <h4 class="text-lg font-semibold">Matcha Protein Shake</h4>
+      <p class="text-[#6eaa6e] mb-3 text-sm">Strength in every sip — Where clean energy meets clean gains</p>
+      <button onclick="toggleInfo(this)" class="bg-[#36813a] text-white px-3 py-1.5 rounded-full text-sm">Learn More</button>
+      <p class="extra-info max-h-0 overflow-hidden opacity-0 pt-0 transition-all duration-700 ease-in-out text-sm text-[#264e36] text-left mt-2">
+        Where mindful energy meets muscle — a smooth blend of matcha and pure protein.
+      </p>
+    </div>
+
+
+    <!-- Product 8 -->
+    <div class="product-card bg-white rounded-xl p-4 shadow-lg text-center text-[#264e36] min-w-[300px] max-w-[300px] snap-start shrink-0 transition-all duration-500 ease-in-out transform hover:scale-105 hover:shadow-2xl hover:cursor-pointer">
+      <img src="C:\SYBSCIT\VS_CODE\kit.jpg.png" alt="Starter Kit" class="mx-auto h-48 object-cover rounded-xl mb-3">
+      <h4 class="text-lg font-semibold">Matcha Starter Kit</h4>
+      <p class="text-[#6eaa6e] mb-3 text-sm">Whisk, bowl, and powder for beginners.</p>
+      <button onclick="toggleInfo(this)" class="bg-[#36813a] text-white px-3 py-1.5 rounded-full text-sm">Learn More</button>
+      <p class="extra-info max-h-0 overflow-hidden opacity-0 pt-0 transition-all duration-700 ease-in-out text-sm text-[#264e36] text-left mt-2">
+        The Matcha Starter Kit includes all essentials to begin your matcha journey: a bamboo whisk (chasen), scoop (chashaku), ceramic bowl (chawan), and a premium tin of ceremonial-grade matcha. Crafted for both beginners and connoisseurs seeking authentic preparation.
+      </p>
+    </div>
+
+    
+
+  </div>
+</section>
+
+  <!-- About Us Expanded -->
+<section id="about" class="py-16 px-6 bg-[#2e5936] text-[#f2f2e1]">
+  <div class="max-w-5xl mx-auto">
+    <h3 class="text-4xl font-bold text-center mb-10 text-[#d7eacc]">About Matcha Bliss</h3>
+
+    <div class="space-y-10">
+      <!-- Manifesto -->
+      <div id="manifesto">
+        <h4 class="text-2xl font-semibold mb-2">🍵 The Matcha Manifesto</h4>
+        <p class="text-[#cbe8c2]">We believe matcha isn't just a drink – it's a way of life. A ritual rooted in mindfulness, health, and natural energy. Our goal? To make authentic matcha a modern wellness staple.</p>
+      </div>
+
+      <!-- Journey -->
+      <div id="journey">
+        <h4 class="text-2xl font-semibold mb-2">🧭 Our Journey to Bliss</h4>
+        <p class="text-[#cbe8c2]">From Japan’s lush Kyoto fields to your kitchen counter – our journey started with a love for tradition and a desire for convenience. Matcha Bliss was born from that blend.</p>
+      </div>
+
+      <!-- Green Inside Out -->
+      <div id="green">
+        <h4 class="text-2xl font-semibold mb-2">🍃 Green Inside Out</h4>
+        <p class="text-[#cbe8c2]">Sustainability is not a trend – it’s our foundation. Our packaging is eco-conscious, and our matcha is cultivated through responsible farming practices.</p>
+      </div>
+
+      <!-- Kyoto to Your Cup -->
+      <div id="kyoto">
+        <h4 class="text-2xl font-semibold mb-2">🎎 Kyoto to Your Cup</h4>
+        <p class="text-[#cbe8c2]">We work directly with artisans and tea masters in Kyoto, ensuring every tin of matcha meets the highest standards of authenticity and flavor.</p>
+      </div>
+
+      <!-- What's in Your Cup -->
+      <div id="whatsinyourcup">
+        <h4 class="text-2xl font-semibold mb-2">🔬 What’s in Your Cup?</h4>
+        <p class="text-[#cbe8c2]">Ceremonial-grade, stone-ground, antioxidant-rich – our matcha contains L-theanine, catechins, and chlorophyll. No additives. No shortcuts.</p>
+      </div>
+
+      <!-- Soul Behind the Sip -->
+      <div id="soul">
+        <h4 class="text-2xl font-semibold mb-2">💚 Soul Behind the Sip</h4>
+        <p class="text-[#cbe8c2]">Each sip supports local farmers, sustainability, and your wellbeing. That’s the soul behind every Matcha Bliss product.</p>
+      </div>
+
+      <!-- Ritual -->
+      <div id="ritual">
+        <h4 class="text-2xl font-semibold mb-2">🌿 The Matcha Ritual</h4>
+        <p class="text-[#cbe8c2]">From scooping to whisking – matcha is a ritual that slows you down, focuses your mind, and fuels your day. It’s your mindful moment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+   <hr class="border-t-2 border-[#264e36] my-6">
+ <!-- Contact Section -->
+<section id="contact" class="py-16 px-6 bg-[#2e5936] text-[#f2f2e1]">
+  <div class="max-w-3xl mx-auto">
+    <h3 class="text-3xl font-bold text-center mb-8 text-[#d7eacc]">Get in Touch</h3>
+
+    <form class="space-y-6 bg-[#3d704a] p-6 rounded-xl shadow-lg">
+      <div>
+        <label for="name" class="block mb-1 font-semibold">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your Full Name" required
+          class="w-full px-4 py-2 rounded-lg bg-[#f2f2e1] text-[#000000] focus:outline-none focus:ring-2 focus:ring-[#6eaa6e]" />
+      </div>
+
+      <div>
+        <label for="phone" class="block mb-1 font-semibold">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="e.g. +91 9876543210" required
+          class="w-full px-4 py-2 rounded-lg bg-[#f2f2e1] text-[#000000] focus:outline-none focus:ring-2 focus:ring-[#6eaa6e]" />
+      </div>
+
+      <div>
+        <label for="email" class="block mb-1 font-semibold">Email</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required
+          class="w-full px-4 py-2 rounded-lg bg-[#f2f2e1] text-[#000000] focus:outline-none focus:ring-2 focus:ring-[#6eaa6e]" />
+      </div>
+
+      <div>
+        <label for="address" class="block mb-1 font-semibold">Address</label>
+        <input type="text" id="address" name="address" placeholder="Your Address" required
+          class="w-full px-4 py-2 rounded-lg bg-[#f2f2e1] text-[#000000] focus:outline-none focus:ring-2 focus:ring-[#6eaa6e]" />
+      </div>
+
+      <div>
+        <label for="message" class="block mb-1 font-semibold">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Your message or query..."
+          class="w-full px-4 py-2 rounded-lg bg-[#f2f2e1] text-[#000000] resize-none focus:outline-none focus:ring-2 focus:ring-[#6eaa6e]"></textarea>
+      </div>
+
+      <div class="text-center">
+        <button type="submit"
+          class="bg-[#36813a] text-white px-6 py-2 rounded-full hover:bg-[#2e6f2e] transition duration-300">Submit</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-[#1f3a28] text-white p-6 text-center mt-12">
+  <p class="text-sm mt-1">Crafted with care by <span class="font-semibold animate-pulse text-[#b6f2b0]">Soham Sagvekar</span></p>
+  <p>&copy; 2025 Matcha Bliss. All rights reserved.</p>
+</footer>
+
+
+  <script>
+  function toggleInfo(button) {
+    const allCards = document.querySelectorAll('.product-card');
+    allCards.forEach(card => {
+      const paragraph = card.querySelector('.extra-info');
+      const btn = card.querySelector('button');
+      if (card.contains(button)) {
+        paragraph.classList.toggle('max-h-0');
+        paragraph.classList.toggle('opacity-0');
+        paragraph.classList.toggle('pt-0');
+        paragraph.classList.toggle('max-h-40');
+        paragraph.classList.toggle('opacity-100');
+        paragraph.classList.toggle('pt-4');
+      } else {
+        paragraph.classList.add('max-h-0', 'opacity-0', 'pt-0');
+        paragraph.classList.remove('max-h-40', 'opacity-100', 'pt-4');
+      }
+    });
+  }
+</script>
+</body>
+</html>
